@@ -1,0 +1,5 @@
+{
+  "name": "Smart Image Stitcher",
+  "description": "A powerful and elegant tool to stitch multiple images into a single professional-grade composite with customizable grid layouts, up to 5 images per row, and AI-powered metadata generation.",
+  "requestFramePermissions": []
+}
